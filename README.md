@@ -8,7 +8,7 @@ Search any GitHub username to explore their profile, repositories, followers, an
 
 ## 🌐 Live Demo
 
-🔗 Vercel Deployment: `https://your-vercel-link.vercel.app`
+🔗 Live Site: https://your-vercel-link.vercel.app
 
 > Replace the above link with your actual Vercel deployment URL.
 
@@ -84,41 +84,38 @@ Displays:
 
 ### 🖥️ Home UI
 
-```md id="1y9dqn"
-![Home UI](./screenshots/home.png)
-```
+![Home UI](./screenshots/Github-profile-finder-01.png)
+
+---
 
 ### 🔍 Search Results
 
-```md id="omlcn0"
-![Search Results](./screenshots/results.png)
-```
+![Search Results](./screenshots/Github-profile-finder-03.png)
+
+---
 
 ### 🌙 Dark Mode
 
-```md id="14xfl6"
-![Dark Mode](./screenshots/darkmode.png)
-```
-
-> Create a `screenshots` folder in your project and place your images there.
+![Dark Mode](./screenshots/Github-profile-finder-02.png)
 
 ---
 
 ## 📂 Project Structure
 
-```bash id="78dtyn"
+```bash
 github-profile-finder/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 ├── config.js
-├── screenshots/
-│   ├── home.png
-│   ├── results.png
-│   └── darkmode.png
+├── .gitignore
+├── README.md
 │
-└── README.md
+├── screenshots/
+│   ├── Github-profile-finder-01.png
+│   ├── Github-profile-finder-02.png
+│   └── darkmode.png
 ```
 
 ---
@@ -127,8 +124,8 @@ github-profile-finder/
 
 ### 1️⃣ Clone the Repository
 
-```bash id="nvmjlwm"
-git clone https://github.com/itzbalajix/github-profile-finder.git
+```bash
+git clone https://github.com/itzbalajix/Git-Hub-Profile-Finder.git
 ```
 
 ### 2️⃣ Open the Project
@@ -147,7 +144,7 @@ The app works without a token.
 
 Example:
 
-```js id="z6vshz"
+```js
 const CONFIG = {
   BASE_URL: "https://api.github.com",
   REPOS_PER_PAGE: 9,
