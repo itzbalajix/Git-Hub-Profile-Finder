@@ -8,7 +8,7 @@ Search any GitHub username to explore their profile, repositories, followers, an
 
 ## 🌐 Live Demo
 
-🔗 Live Site: https://your-vercel-link.vercel.app
+🔗 Live Site: (https://git-hub-profile-finder-drab.vercel.app/)
 
 > Replace the above link with your actual Vercel deployment URL.
 
